@@ -14,9 +14,9 @@ public class DatabaseConfig {
     @Bean
     public DataSource dataSource() {
         HikariConfig config = new HikariConfig();
-        config.setJdbcUrl("jdbc:postgresql://localhost:5432/testdb1");
-        config.setUsername("postgres");
-        config.setPassword("postgres");
+        config.setJdbcUrl("jdbc:postgresql://localhost:5432/usersdb");
+        config.setUsername("user");
+        config.setPassword("password");
         config.setMaximumPoolSize(10);
         config.setMinimumIdle(2);
         config.setPoolName("HikariUsersPool");

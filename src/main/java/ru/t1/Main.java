@@ -2,7 +2,6 @@ package ru.t1;
 
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-import ru.t1.config.DatabaseConfig;
 import ru.t1.model.User;
 import ru.t1.service.UserService;
 
